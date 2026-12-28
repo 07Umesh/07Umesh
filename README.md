@@ -53,23 +53,24 @@
  
 </div>
  
-## 🏆 Achievements & Training
+## 🏆 Achievements & Certifications
 
-- 🤖 [Certificate 1 – Industrial Robotics Training](https://drive.google.com/file/d/1-hq8u0DRIxFqw914OWStzJdnwuZ2dxhz/view)
-- 💡 [Certificate 2 – AICTE Innovation & Entrepreneurship Bootcamp](https://drive.google.com/file/d/11cDj0MRjA_vqPm25jlNOE_kyVyplvt_c/view)
-- 🏅 [Certificate 3](https://drive.google.com/file/d/1Rnovj8dP4Du54C0e4cjO7LIfHOeld8Tv/view)
-- 📜 [Certificate 4](https://drive.google.com/file/d/1ZquW2UqlR22B1WYZfKOQKJKEwJu8Bzfz/view)
-- 📚 [Certificate 5](https://drive.google.com/file/d/1p7EE1v1NPbuHbkZBHWrm8ndh57ws1Sxo/view)
-- 🎓 [Certificate 6](https://drive.google.com/file/d/1y5o495yk2U3aCYfSIiqWoyVLEA4Qs3FF/view)
+| Certification / Training | Certificate |
+|:---|:---:|
+| Industrial Robotics Training – SSPU, Pune | [View Certificate](https://drive.google.com/file/d/1-hq8u0DRIxFqw914OWStzJdnwuZ2dxhz/view) |
+| AICTE Innovation, Design & Entrepreneurship Bootcamp | [View Certificate](https://drive.google.com/file/d/11cDj0MRjA_vqPm25jlNOE_kyVyplvt_c/view) |
+| C++ Programming | [View Certificate](https://drive.google.com/file/d/1Rnovj8dP4Du54C0e4cjO7LIfHOeld8Tv/view) |
+| C Programming | [View Certificate](https://drive.google.com/file/d/1ZquW2UqlR22B1WYZfKOQKJKEwJu8Bzfz/view) |
+| Python Programming | [View Certificate](https://drive.google.com/file/d/1p7EE1v1NPbuHbkZBHWrm8ndh57ws1Sxo/view) |
+| Machine Learning | [View Certificate](https://drive.google.com/file/d/1y5o495yk2U3aCYfSIiqWoyVLEA4Qs3FF/view) |
 
 <div align="center">
 
-**Open to opportunities. Let's connect!**
+**Open to Software Development & Engineering Opportunities. Let's Connect!**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt=""/>
 
 </div>
- 
 <div align="center">
  
 **Open to opportunities. Let's connect!**
